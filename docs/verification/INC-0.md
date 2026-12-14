@@ -21,4 +21,4 @@ useful result here: explain it in the last column.
 
 ## Reflection
 
-I will add comments later
+Surprised that a private repo's ruleset isn't enforced on the free plan; I'd tell a new teammate to test a rule by trying to break it.
