@@ -1,0 +1,16 @@
+# Simulated teams. One person plays all three; replace @smuthye.
+# Default owner
+* @smuthye
+
+# Platform team: Claude Code configuration, CI, infrastructure
+/.claude/ @smuthye
+/CLAUDE.md @smuthye
+/.github/ @smuthye
+/infra/ @smuthye
+
+# Support-AI team
+/src/refund_desk/support_agent/ @smuthye
+/src/refund_desk/orders_mcp/ @smuthye
+
+# Extraction team
+/src/refund_desk/receipt_extract/ @smuthye

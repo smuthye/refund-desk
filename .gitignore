@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets (never committed; Claude Code is also denied read access)
+.env
+.env.*
+config/*.secrets.yaml
+
+# Personal Claude Code files
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/instructions-loaded.log
+
+# Local audit trail, generated data and throwaway files
+.claude/audit/
+data/generated/
+tmp/

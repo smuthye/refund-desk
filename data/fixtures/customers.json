@@ -1,0 +1,5 @@
+[
+  {"customer_id": "C-1001", "name": "Ava Lindqvist", "email": "ava@example.test", "tier": "gold"},
+  {"customer_id": "C-1002", "name": "Ravi Menon", "email": "ravi@example.test", "tier": "standard"},
+  {"customer_id": "C-1003", "name": "Ravi Menon", "email": "r.menon@example.test", "tier": "standard"}
+]

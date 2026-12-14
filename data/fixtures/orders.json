@@ -1,0 +1,5 @@
+[
+  {"order_id": "O-5001", "customer_id": "C-1001", "total_cents": 12999, "status": "delivered", "delivered_at": "2026-11-28T15:04:00Z"},
+  {"order_id": "O-5002", "customer_id": "C-1002", "total_cents": 64900, "status": "delivered", "delivered_at": 1796031000},
+  {"order_id": "O-5003", "customer_id": "C-1003", "total_cents": 2500, "status": "in_transit", "delivered_at": null}
+]
