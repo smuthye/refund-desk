@@ -5,6 +5,7 @@ description = "AI-assisted returns and refunds resolution (Larkspur Home Goods, 
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "httpx>=0.29.0",
     "pydantic>=2.14.4",
 ]
 
